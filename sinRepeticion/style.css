@@ -1,0 +1,220 @@
+body
+{
+    background-color: rgba(160, 180, 208, 0.815);
+    font-family: 'Times New Roman';
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button
+{
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.caja
+{
+    width: 450px;
+    background-color: rgba(26, 46, 75, 0.603);
+    border-radius: 30px;
+    border: 1px solid rgb(223, 233, 247);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0 0 40px 0 rgba(122, 147, 173, 0.69);
+    padding: 10px;
+    margin: 30px auto 0 50px;
+}
+
+.cajaDatos
+{
+    margin-left: 65px;
+}
+
+input
+{
+    margin-right: 5px;
+    margin-left: 5px;
+    margin-top: 5px;
+    border: 1px solid rgb(223, 233, 247);
+    border-radius: 5px;
+    background-color: rgba(96, 130, 202, 0.681);
+    color: rgba(3, 23, 70, 0.799);
+}
+
+input::placeholder
+{
+    font-family: 'Times New Roman';
+    font-size: 20px;
+    box-sizing: border-box;
+    padding: 5px;
+    color: rgba(3, 23, 70, 0.799);
+    font-weight: 400;
+}
+
+#numeroDatos
+{
+    margin-left: 0;
+}
+
+#muestra
+{
+    width: 100px;
+    margin-left: 20px;
+}
+
+.botones
+{
+    width: 100px;
+    font-family: 'Times New Roman';
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#aceptar
+{
+    margin-left: 35px;
+    margin-right: 55px;
+}
+
+.cajaRespuesta
+{
+    margin-top: 20px;
+    width: 400px;
+    padding: 5px;
+    box-sizing: border-box;
+    background-color: rgba(160, 180, 208, 0.815);
+    border-radius: 30px;
+    border: 1px solid rgb(223, 233, 247);
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 40px 0 rgba(122, 147, 173, 0.69);
+}
+
+p
+{
+    margin: 10px 5px 5px 20px;
+}
+
+.cajasDatos
+{
+    flex: 0 0 auto;
+    width: 75px;
+    padding: 5px;
+    margin: 6px 3px 9px 25px;
+    box-sizing: border-box;
+}
+
+#datos
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#calcular
+{
+    margin-left: 40px;
+    margin-bottom: 10px;
+}
+
+#limpiarDatos
+{
+    margin-left: 20px;
+    width: 130px;
+}
+
+.contenedorTablas
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 30px;
+    padding: 0 20px 20px 50px; 
+    
+}
+
+#contenedorTabla1
+{
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+#contenedorTabla2
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#tabla1, #tabla2
+{
+    border-collapse: collapse;
+    font-family: 'Times New Roman';
+    background-color: rgba(26, 46, 75, 0.603);
+    color: rgba(1, 18, 47, 0.815);
+    box-shadow: 0 0 40px 0 rgba(122, 147, 173, 0.69);
+}
+
+#tabla1 th, #tabla2 th
+{
+    background-color: rgba(96, 130, 202, 0.681);
+    padding: 6px 12px;
+    border: 1px solid rgb(223, 233, 247);
+    font-size: 18px;
+}
+
+#tabla1 td, #tabla2 td
+{
+    padding: 5px 12px;
+    border: 1px solid rgb(223, 233, 247);
+    font-size: 16px;
+    text-align: center;
+}
+
+#mediaDeMedias
+{
+    font-family: 'Times New Roman';
+    font-size: 18px;
+    color: rgba(1, 18, 47, 0.815);
+    margin-top: 10px;
+    margin-left: 0;
+}
+#filaFinal
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+
+@media (max-width: 768px)
+{
+    .caja
+    {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    #contenedorTablas
+    {
+        flex-direction: column;
+        padding: 0 10px;
+    }
+
+    #contenedorTabla1
+    {
+        width: 100%;
+        overflow-x: auto;
+    }
+}
